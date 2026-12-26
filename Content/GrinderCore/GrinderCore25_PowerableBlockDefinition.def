@@ -1,0 +1,27 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7a3e91c4-5d28-4f6b-8e17-2b9c4d02e006",
+    "UIData": {
+      "Name": "Grinder Core",
+      "Icon": "{G}7a3e91c4-5d28-4f6b-8e17-2b9c4d02e013"
+    },
+    "MountPointGeneratorSettings": {
+      "Directions": "Forward, Left, Right, Up, Down"
+    },
+    "Density": "3dca2cf9-e9b5-4df4-99ed-f7d12f2fce7b",
+    "Recipe": "7a3e91c4-5d28-4f6b-8e17-2b9c4d02e008",
+    "RecipeEfficiency": "30e09afc-4437-49fe-aff5-54553d05d3c4",
+    "BlockKind": "7a3e91c4-5d28-4f6b-8e17-2b9c4d02e009",
+    "PCU": 5,
+    "ConsumedResource": {
+      "Type": "bcded093-f5c0-4997-af3a-a6fbd853ad66",
+      "Amount": 0.02
+    }
+  }
+}

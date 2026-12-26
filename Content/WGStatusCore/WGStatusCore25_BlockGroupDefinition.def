@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7a3e91c4-5d28-4f6b-8e17-2b9c4d03e00a",
+    "Name": "Welder and Grinding Status Core",
+    "Order": 15,
+    "Subcategories": [
+      {
+        "Key": "7a3e91c4-5d28-4f6b-8e17-2b9c4d03f051",
+        "Value": "2b1fbba1-2cf7-46b4-b1fa-4270eee6be44"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

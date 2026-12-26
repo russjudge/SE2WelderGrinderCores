@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7a3e91c4-5d28-4f6b-8e17-2b9c4d02e009",
+    "Name": "Grinder Core",
+    "Description": "The brain of a salvage drone. On a ship with grinders, thrusters, gyroscopes and power, it grinds down the grid you pick, brings the parts home whenever its cargo is 90% full, and goes back until the grid is gone. Pick the grid and start it in the terminal: Control, then select the Grinder Core.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "7a3e91c4-5d28-4f6b-8e17-2b9c4d02f050",
+        "Value": "7a3e91c4-5d28-4f6b-8e17-2b9c4d02e00a"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "7a3e91c4-5d28-4f6b-8e17-2b9c4d01e009",
+    "Name": "Welder Core",
+    "Description": "The brain of a repair drone. On a ship with welders, thrusters, gyroscopes and power, it leaves its dock to repair damaged grids and finish projected blocks within the range you set, fetches the parts it needs from the dock (and queues them at the dock's assemblers when there are none), and comes home when the work is done. Switch it on to start it. Set it up in the terminal: Control, then select the Welder Core.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "7a3e91c4-5d28-4f6b-8e17-2b9c4d01f050",
+        "Value": "7a3e91c4-5d28-4f6b-8e17-2b9c4d01e00a"
+      }
+    ]
+  }
+}
